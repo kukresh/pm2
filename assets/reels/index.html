@@ -117,14 +117,33 @@ summary{font-weight:650;font-size:18px;cursor:pointer}#scope{margin-top:15px}#ex
 #sFilters select{min-width:120px}
 @media(max-width:700px){.frames{grid-template-columns:1fr}#sFilters select{min-width:40%}.series{padding:15px}.series input{max-width:100%;min-height:42px}.series .two{grid-template-columns:repeat(2,minmax(0,1fr))}.series .two label{font-size:12px}.series .row button{font-size:13px}}
 #days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}#days button{display:grid;justify-items:center;gap:3px;padding:8px 1px;background:#f6f6fa;border-color:transparent;font-size:16px}#days button.chosen{border-color:#007aff;background:#eaf4ff}#days small{font-size:11px}#days button i,#legend i{border-radius:50%;width:7px;height:7px;display:inline-block}#legend{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0}#legend button{font-size:12px;padding:7px}#sFilters{scroll-margin-top:185px}.routine p{font-size:14px}.routine summary{font-size:16px}#sAnalysis th{padding:10px;text-align:center}#sAnalysis td{text-align:center;cursor:auto}.series .check input{min-height:0}.series .check{font-size:13px}.series .two{margin:14px 0}#stories a{text-decoration:none;border-radius:12px}#stories .row{flex-wrap:wrap}#sDay{max-width:100%}@media(max-width:550px){#days{gap:3px}#days button{border-radius:9px}#legend button{font-size:11px}#sDay{width:45%}#stories .panel{padding:13px}.series .row .tag{font-size:12px}.series .check input{flex:none}}
+main{padding-bottom:40px}#metricsPanel{scroll-margin-top:180px}#groupHead,#nextTask,#countrow{scroll-margin-top:180px}#groupHead{margin:26px 0 20px}#groupHead h1{margin:0;font-size:34px}#facets{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+#facets button{display:block;white-space:normal;text-align:left;border-radius:20px;padding:18px;background:white;color:#1d1d1f;box-shadow:0 3px 12px #00000006}
+#facets button[aria-pressed=true]{border-color:var(--t);background:color-mix(in srgb,var(--t) 6%,white);box-shadow:0 0 0 1px var(--t)}
+#facets button:disabled{opacity:.45;cursor:default}#facets .row{color:var(--t);font-size:24px;margin-bottom:12px}#facets svg{padding:8px;border-radius:12px;background:color-mix(in srgb,var(--t) 11%,white);height:38px;width:38px}
+#facets b{display:block;font-size:18px;letter-spacing:-.45px}#facets small{font-size:13px;font-weight:450}
+#subHead{justify-content:start;margin:20px 0 10px;min-height:37px}#activeCount{color:#707079}#allGroups{margin-left:auto}
+#nextTask{display:flex;justify-content:space-between;align-items:center;gap:15px;background:linear-gradient(118deg,#172944,#243d63);color:white;padding:23px;border-radius:20px}
+#nextTask p{color:#d9e4f8;margin-top:7px}#nextTask small{color:#a9ccff;letter-spacing:1px;font-weight:650}#nextTask h3{margin-top:6px;font-size:22px}#nextTask button{background:#fff;color:#194983}
+.tools{display:flex;gap:8px;margin:14px 0;flex-wrap:wrap}.tools button[aria-expanded=true]{background:#dcecff;color:#005fb5}#countrow{margin-bottom:10px}
+.bucket summary{font-size:17px}.bucket summary small{float:right;font-weight:400}.strip{width:100%;display:grid;grid-template-columns:38px 1fr auto 20px;gap:10px;white-space:normal;text-align:left;border:0;border-top:var(--line);padding:14px 0;border-radius:0}
+.strip .number{color:var(--tone);font-weight:bold}.strip b,.strip small{display:block}.strip small{margin-top:4px;font-weight:400;font-size:13px}.strip svg{color:#888}.bucket[open] summary{margin-bottom:12px}
+#results{padding-bottom:10px}#save{margin-top:12px}.prep{border-left:4px solid #007aff;padding:12px;background:#f3f7ff;border-radius:9px;margin:15px 0}
+@media(max-width:950px){#mode button{padding:7px 9px;font-size:13px}#facets{grid-template-columns:1fr 1fr}#groupHead h1{font-size:26px}}
+@media(max-width:700px){#groupHead{margin:16px 0 12px}#groupHead h1{font-size:23px}#groupBy{font-size:13px;padding:9px 6px}#facets{gap:9px}#facets button{padding:12px;border-radius:16px}#facets b{font-size:15px}#facets small{font-size:11px}#facets .row{font-size:19px;margin-bottom:6px}#facets svg{width:30px;height:30px;padding:6px}#nextTask{padding:17px;display:block}#nextTask h3{font-size:19px}#nextTask button{margin-top:14px;width:100%}#subHead{margin:10px 0;flex-wrap:wrap;font-size:12px}#subHead h3{font-size:16px}#subHead button{padding:6px 8px}.tools button{flex:1}.bucket{padding:14px}.bucket summary{font-size:15px}.strip{grid-template-columns:22px 1fr 20px}.strip .flag{grid-column:2;justify-self:start}.strip svg{grid-column:3;grid-row:1}#mode button{padding:7px 3px}#mode svg{display:none}#groupHead,#countrow,#nextTask{scroll-margin-top:174px}}
 </style>
 <header><nav><div class="brand"><i data-icon="film"></i>ИРИНА МЕЛЬНИК <span>/ 40 REELS</span></div><div class="segment" id="mode"></div><button class="blue" id="export"><i data-icon="down"></i>Экспорт CSV</button></nav><div id="sections" class="segment"><button data-hash="reels">Reels</button><button data-hash="stories">Сторис</button></div></header>
-<main><h1>Честно о перманенте</h1><div class="muted" id="save">Версия 1.4 · Производство и аналитика · Данные сохраняются в этом браузере</div>
-<div class="filters"><button id="newset" class="blue">Новые · 31–40</button><button id="jan" class="link">Новогодняя серия · 1–10 января 2027</button><a href="Irina.pdf" style="color:#0068d5">PDF · 40 сценариев</a></div><div class="widgets" id="stats"></div>
-<details class="panel" id="analytics"><summary>Баланс контента и конверсия</summary><select id="scope" aria-label="Выборка"><option value="all">Вся база</option><option value="published">Только опубликованные</option><option value="subset">По фильтрам списка</option></select><div id="report"></div></details><div id="extra"></div>
-<div class="filters"><div class="search"><i data-icon="search"></i><input id="q" type="search" placeholder="Поиск по теме, обложке и тексту" aria-label="Поиск"></div><select id="category" aria-label="Серия и тема"></select><select id="sort" aria-label="Сортировка"></select></div>
-<div id="pills"></div><div class="row" style="margin:20px 0 14px"><h3 id="count"></h3><button class="link" id="reset">Сбросить</button></div>
-<div id="results"></div></main>
+<main><div class="row" id="groupHead"><h1>Что снимаем?</h1><select id="groupBy" aria-label="Группировка"><option value="kind">По задаче</option><option value="setup">По съёмке</option><option value="service">По услуге</option><option value="status">По этапу</option></select></div>
+<div id="facets"></div><div class="row" id="subHead"><h3 id="choose"></h3><span id="activeCount"></span><button id="allGroups" class="link">Все разделы</button></div>
+<div id="nextTask"></div>
+<div class="tools"><div class="search"><i data-icon="search"></i><input id="q" type="search" placeholder="Поиск по теме, обложке и тексту" aria-label="Поиск"></div><button id="filterButton" aria-expanded="false">Фильтры</button><button id="reportButton">Аналитика</button></div>
+<div id="filterPanel" hidden><div class="filters"><select id="category" aria-label="Серия и тема"></select><select id="sort" aria-label="Сортировка"></select></div><div id="extra"></div>
+<div id="pills"></div></div><div id="metricsPanel" hidden><div class="widgets" id="stats"></div>
+<details class="panel" id="analytics"><summary>Баланс контента и конверсия</summary><select id="scope" aria-label="Выборка"><option value="all">Вся база</option><option value="published">Только опубликованные</option><option value="subset">По фильтрам списка</option></select><div id="report"></div></details></div>
+<div class="row" id="countrow"><b id="count"></b><button class="link" id="reset">Сбросить</button></div>
+<div id="results"></div>
+<div class="filters"><button id="newset" class="link">Новые · 31–40</button><button id="jan" class="link">Январь · 23–30</button><a href="Irina.pdf">PDF · 40 сценариев</a></div><div class="muted" id="save">Версия 1.5 · Данные сохраняются в этом браузере</div>
+</main>
 <section id="stories" hidden><h1>Сторис</h1><div id="sInfo" class="muted">31 день + запасная серия · Показатели вносятся вручную и сохраняются в этом браузере</div>
 <div class="panel" style="margin-top:18px"><div class="row"><h2>Январь 2027</h2><a class="link" href="Stories.xlsx" download>Excel ↓</a></div><p id="planInfo"></p><div id="days"></div><div id="legend"></div>
 <details class="routine"><summary>Как вести месяц</summary>
@@ -2094,25 +2113,80 @@ html('sort',Object.entries(columns).flatMap(([k,v])=>(k in metrics?[-1,1]:[1,-1]
 function segment(id,labels,v){
  html(id,labels.map((s,i)=>'<button aria-pressed="'+(i===v)+'" class="'+(i===v?'on':'')+'" data-n="'+i+'">'+s+'</button>').join(''))
 }
+const prep=[[3, "Фото старого перманента с разрешением и калька. Отметить выступающий хвостик."], [2, "Щёточка, зеркало и эскиз. Снять участок, где не хватает волосков."], [3, "Два снимка одних бровей с датами. Совместить их в одном масштабе."], [3, "Телефон с согласованным фото и зеркало. Закрыть хвостик пальцем."], [2, "Снять примерку у зеркала, затем показать, как легко стереть эскиз."], [1, "Два контура на кальке. Совместить прямую линию и прежний изгиб."], [1, "Показать на макете, что может скрываться под карандашом. При реальном примере получить согласие."], [3, "Свежий и заживший результат одной работы при одинаковом свете."], [0, "Свой портрет десятилетней давности. Повторить тот же ракурс сегодня."], [0, "Поставить телефон на уровне глаз. Снять «Да ладно?» и паузу с расслабленным лицом."], [1, "Карандаш с ластиком и карточки расходов. Показать разницу между добавлением и удалением."], [2, "Снять модель с пробной стрелкой. Одинаковый ракурс при открытом и закрытом глазе."], [1, "Зеркало, карандаш и схема двух бровей. На кальке показать, что конкретно можно изменить."], [1, "Календарь и приглашение. Сопоставить дату свадьбы и процедуры."], [3, "Пара фото одной работы с интервалом в три года. Проверить даты, согласие и все обновления."], [2, "Клиентка в привычных очках. Показать, как оправа меняет вид эскиза."], [2, "Взрослая модель, щёточка и гель. Снять светлые волоски крупно."], [1, "Пинцет и телефон. Показать, как снять брови у окна без фильтра."], [0, "Снять себя одним дублем у лампы и окна. Сравнить реальные оттенки."], [1, "Калька поверх эскиза. Снять две версии хвостика и убрать верхний слой."], [0, "Показать на себе две примерки карандашом. Оставить камеру на уровне глаз."], [1, "Белая карточка и пустая анкета. Скрыть названия препаратов и личные данные."], [4, "Халат, кофе и ёлка. До съёмки подобрать разрешённые макрокадры работ."], [4, "Чашка, мандарины и зеркало. Склеить домашний кадр с примеркой в кабинете."], [4, "Коробка, сертификат без номера и разрешённый кадр зажившей межреснички."], [4, "Свой смешной портрет и разрешённые примеры работ на зрелой коже."], [4, "Список целей, карандаш и конфета. Снять зачёркивание крупным планом."], [4, "Очки, мандарины и два ракурса для двух ролей. Подготовить макро работ с разрешением."], [4, "Календарь января и свободный кабинет. Подготовить заживший результат с согласием."], [4, "Будильник, таймер и разрешённая нарезка работ. Вставить расчёт на экране."], [0, "Карандаш для губ и зеркало. Снять профиль и анфас у окна."], [0, "Телефон и блокнот. Записать обе роли с двух сторон стола."], [3, "Три снимка одних губ с датами и согласием. Проверить, что через месяц губы без помады."], [0, "Зафиксировать свет. На одной половине лица показать три приёма макияжа."], [0, "Калькулятор, фен и бальзам. Записать реплики обоих супругов."], [0, "Карандаш для глаз. Снять один глаз с макияжем и второй без, проверить буквы А и Б."], [2, "Подготовить кабинет, чистую анкету, памятку и согласие на съёмку визита."], [0, "Один телефон, линейка и пять смен позы. Все типажи играет Ира."], [0, "Две помады и карандаш. Снять один и тот же участок губ у окна."], [3, "Подтверждённые фото двух зон у одной клиентки с её согласием, датами и одинаковым светом."]];
+const groups={
+ kind:['По задаче',['Привлечь внимание','Объяснить процедуру','Получить запись','Развлечь'],['Привлекающие','Информационные','Продающие','Развлекательные'],['#7747ca','#1367c7','#be3658','#ac5b00'],['eye','grid','dm','film']],
+ setup:['По съёмке',['Ира в кадре','Стол и реквизит','С моделью','Фото работ','Новый год'],['Можно снять самой','Крупные планы и схемы','Согласовать съёмку','Подобрать фото с датами','Праздничный реквизит']],
+ service:['По услуге',lists.service,['Форма и цвет','Контур и оттенок','Межресничка и стрелки','Старый перманент','Знакомство и юмор']],
+ status:['По этапу',stages,['Выбрать и подготовить','Закончить съёмку','Смонтировать и выложить','Внести результаты'],inks]
+};
+let by='kind',section=-1;
+const which=s=>by==='kind'?[2,1,0,3][lists.kind.indexOf(value(s,'kind'))]:by==='setup'?prep[s.id][0]:by==='status'?data[s.id].status:lists.service.indexOf(value(s,'service'));
+const action=s=>['Подготовить съёмку','Закончить съёмку',data[s.id].edit?'Подготовить публикацию':'Смонтировать','Внести результаты'][data[s.id].status];
+const duration=s=>Number(s.shots.at(-1).time.slice(-2))+' сек';
+function board(rows){
+ const [,titles,sub,tints=['#3061bf','#8051b7','#16765b','#b54165','#945b10'],icons=['film','grid','dm','eye','save']]=groups[by];
+ const all=titles.map((_,i)=>rows.filter(s=>which(s)===i));
+ 
+ const filtered=section<0?rows:(all[section]||[]);
+ const rank=s=>[2,0,1,3][data[s.id].status];
+ const sorted=filtered.filter(s=>data[s.id].status<3).sort((a,b)=>rank(a)-rank(b)||(value(a,'planned')||'9999').localeCompare(value(b,'planned')||'9999')||lists.priority.indexOf(value(a,'priority'))-lists.priority.indexOf(value(b,'priority'))||prep[a.id][0]-prep[b.id][0]||a.id-b.id);
+ const next=sorted[0];
+ html('facets',titles.map((t,i)=>`<button data-facet="${i}" aria-pressed="${section===i}" style="--t:${tints[i]}" ${all[i].length?'':'disabled'}><span class="row">${icon(icons[i])}<strong>${all[i].length}</strong></span><b>${t}</b><small>${sub[i]}</small></button>`).join(''));
+ html('nextTask',next?`<div class="nextbody"><small>ДАЛЬШЕ · №${next.id+1} · ${duration(next)} ${plan(next)?' · '+plan(next):''}</small><h3>${next.title}</h3><p>${data[next.id].status===2?'Проверьте монтаж, обложку и дату публикации.':prep[next.id][1]}</p></div><button data-task="${next.id}" class="blue">${action(next)} ${icon('arrow')}</button>`:(filtered.length?'Все ролики в этой группе опубликованы. Проверьте показатели в таблице.':'Нет совпадений. Сбросьте фильтры.'));
+ $('nextTask').hidden=!rows.length;
+ $('choose').textContent=section<0?'Выберите раздел':titles[section];
+ $('allGroups').hidden=section<0;
+ $('activeCount').textContent=filtered.length+' из 40';
+ return filtered
+}
+function compact(rows){
+ const [,titles,,tints=['#3061bf','#8051b7','#16765b','#b54165','#945b10']]=groups[by];
+ return titles.map((t,i)=>{
+ const items=rows.filter(s=>which(s)===i);
+ if(!items.length)return '';
+ const opened=document.querySelector('#results details[data-part="'+by+i+'"][open]');
+ const list=items.map(s=>{
+ const r=data[s.id];
+ return `<button class="strip" data-open="${s.id}"><span class="number">${s.number.slice(0,2)}</span><span><b>${s.title}</b><small>${duration(s)} · ${groups.setup[1][prep[s.id][0]]} · ${value(s,'service')}${plan(s)?' · '+plan(s):''}</small></span><span class="flag" style="color:${inks[r.status]};background:${back[r.status]}">${stages[r.status]}</span>${icon('arrow')}</button>`
+ }).join('');
+ return `<details data-part="${by+i}" class="bucket panel" style="--tone:${tints[i]}" ${opened||section===i||rows.length<=10||$('q').value?'open':''}><summary><span class="dot" style="--c:${tints[i]}"></span>${t} · ${items.length}<small>${items.filter(s=>data[s.id].status>=2).length} снято</small></summary>${list}</details>`
+ }).join('')
+}
+function browse(){
+ mode=0;
+ render()
+}
+$('facets').onclick=e=>{const b=e.target.closest('[data-facet]');if(!b)return;section=section===+b.dataset.facet?-1:+b.dataset.facet;browse();if(section>=0)$('nextTask').scrollIntoView({block:'start',behavior:'smooth'})};
+$('groupBy').onchange=e=>{by=e.target.value;section=-1;browse()};
+$('allGroups').onclick=()=>{section=-1;browse();$('groupHead').scrollIntoView()};
+$('nextTask').onclick=e=>{const b=e.target.closest('[data-task]');if(!b)return;selected=+b.dataset.task;tab=data[selected].status>=2?1:0;draw();$('sheet').showModal();requestAnimationFrame(()=>$('sheet').classList.add('visible'))};
+
+$('filterButton').onclick=()=>{$('filterPanel').hidden=!$('filterPanel').hidden;$('filterButton').setAttribute('aria-expanded',!$('filterPanel').hidden)};
+$('reportButton').onclick=()=>{$('metricsPanel').hidden=!$('metricsPanel').hidden;$('analytics').open=true;$('reportButton').setAttribute('aria-expanded',!$('metricsPanel').hidden)};
 function render(){
- segment('mode',[icon('grid')+'Карточки',icon('table')+'Таблица'],mode);
+ segment('mode',['Обзор',icon('grid')+'Карточки',icon('table')+'Таблица'],mode);
  html('pills',['Все',...stages].map((v,j)=>'<button class="pill '+(filter===j-1?'on':'')+'" data-n="'+(j-1)+'">'+(j?'<i class="dot" style="--c:'+colors[j-1]+'"></i>':'')+v+'</button>').join(''));
  const [k,d]=$('sort').value.split(':'),q=norm($('q').value.trim()),cat=cats[+$('category').value-1];
- const rows=SCENARIOS.filter(s=>matches(s)&&(!cat||cat===s.category)&&(filter<0||data[s.id].status===filter)&&(texts[s.id]+' '+norm(Object.keys(labels).map(k=>value(s,k)).join(' '))).includes(q));
+ let rows=SCENARIOS.filter(s=>matches(s)&&(!cat||cat===s.category)&&(filter<0||data[s.id].status===filter)&&(texts[s.id]+' '+norm(Object.keys(labels).map(k=>value(s,k)).join(' '))).includes(q));
  const val=s=>k==='planned'?+(value(s,k).replaceAll('-','')|| (d>0?99999999:0)):k==='conv'?(+data[s.id].dm||0)/(+data[s.id].views||Infinity):k==='id'?s.id:+data[s.id][k]||0;
  rows.sort((a,b)=>d*(k==='title'?a.title.localeCompare(b.title,'ru'):val(a)-val(b)));
- visible=rows;insights();$('count').textContent='Сценарии · '+rows.length+' из 40';
- $('results').className=mode?'':'grid';
- html('results',!rows.length?'<div class="panel">Нет совпадений. Измените поиск или сбросьте фильтры.</div>':mode?table(rows):rows.map(card).join(''))
+ rows=board(rows);
+ const nf=[...document.querySelectorAll('#extra select,#extra input')].filter(x=>x.value).length+Number(!!cat)+Number(filter>=0);
+ $('filterButton').textContent='Фильтры'+(nf?' · '+nf:'');
+ $('nextTask').hidden=mode!==0||!rows.length;
+ $('count').textContent='';visible=rows;insights();$('count').textContent='Сценарии · '+rows.length+' из 40';
+ $('results').className=mode===1?'grid':'';
+ html('results',!rows.length?'<div class="panel">Нет совпадений. Измените поиск или сбросьте фильтры.</div>':mode===0?compact(rows):mode===2?table(rows):rows.map(card).join(''))
 }
-$('reset').onclick=()=>{$('extra').querySelectorAll('select,input').forEach(x=>x.value='');$('q').value='';$('category').selectedIndex=$('sort').selectedIndex=0;filter=-1;render()};
+$('reset').onclick=()=>{section=-1;$('extra').querySelectorAll('select,input').forEach(x=>x.value='');$('q').value='';$('category').selectedIndex=$('sort').selectedIndex=0;filter=-1;render()};
 function january(){$('reset').click();$('category').selectedIndex=cats.indexOf('Новогодняя серия')+1;render()}
 $('jan').onclick=january;
 $('q').oninput=$('category').onchange=$('sort').onchange=render;
 for(const id of ['mode','pills','tabs'])$(id).onclick=e=>{
  const b=e.target.closest('button');if(!b)return;const v=+b.dataset.n;
  if(id==='tabs'){tab=v;draw();return}
- if(id==='mode')mode=v;else filter=v;render();
+ if(id==='mode')mode=v;else filter=v;render();if(id==="mode")$("countrow").scrollIntoView({block:"start"});
  if(id==='pills')$('pills').querySelector('.on').scrollIntoView({block:'nearest',inline:'nearest'})
 };
 $('results').onclick=e=>{
@@ -2132,7 +2206,7 @@ function draw(){
  html('meta',tag(s));$('topic').textContent=s.title;$('sheet').scrollTop=0;
  segment('tabs',['Сценарий и съёмка','Результаты и заметки'],tab);
  if(!tab){
- html('content',`<div class="panel">${chips(s)}<br><small>ОБЛОЖКА</small><h3>${s.cover}</h3></div>
+ html('content',`<div class="panel">${chips(s)}<br><div class="prep"><b>${groups.setup[1][prep[i][0]]} · ${duration(s)}</b><br>${prep[i][1]}<br><button style="margin-top:8px" class="link" onclick="tab=1;draw()">План и статус</button>${stories.map((story,j)=>story.reel===i+1?`<button class="link pair" style="margin-top:8px;white-space:normal;text-align:left" onclick="goStory(${j})">Сторис S${storyNum(j)} · ${story.title} →</button>`:'').join('')}</div><small>ОБЛОЖКА</small><h3>${s.cover}</h3></div>
  <div class="row" style="margin:16px 0"><b>Раскадровка</b><button data-copy="lines" class="link">Копировать реплики</button></div>`+
  s.shots.map(t=>`<div class="panel"><b style="color:#0068d5">${t.time}</b> · ${t.subtitle}<p>${t.line}</p><div class="muted">Кадр · ${t.action}</div></div>`).join('')+
  `<div class="panel"><b>Подпись к ролику</b><p>${s.caption}</p><button data-copy="caption" class="link">Копировать подпись</button></div><div class="panel"><b>Примеры работ Ирины</b><div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:10px">${photos.map(src=>'<img alt="Деталь работы" src="'+src+'">').join('')}</div></div>`);return}
@@ -2155,7 +2229,7 @@ document.addEventListener('input',e=>{
  }else r[k]=el.value;
  persist();stats();
  if($('funnel'))$('funnel').textContent=calc(r);
- if($('rate'+el.dataset.id))$('rate'+el.dataset.id).textContent=mode?convert(r):'Записей · '+(r.bookings||0)+' · В директ '+convert(r);
+ if($('rate'+el.dataset.id))$('rate'+el.dataset.id).textContent=mode===2?convert(r):'Записей · '+(r.bookings||0)+' · В директ '+convert(r);
  if(k==='planned'&&$('sheet').open)html('meta',tag(SCENARIOS[selected]));
  if(['status','shot','pub'].includes(k)){
   if(el.closest('dialog')){
@@ -2194,7 +2268,8 @@ document.addEventListener('change',e=>{
 });
 function latest(){$('reset').click();$('category').selectedIndex=cats.indexOf('Серия 31–40')+1;render()}
 $('newset').onclick=latest;
-stats();render();if(location.hash==='#new')latest();if(location.hash==='#analytics')$('analytics').open=true;if(location.hash==='#january')january();
+stats();render();if(location.hash==='#new')latest();if(location.hash==='#analytics')$('reportButton').click();if(location.hash==='#january')january();
+$('jan').onclick=()=>{january();$('countrow').scrollIntoView()};$('newset').onclick=()=>{latest();$('countrow').scrollIntoView()};
 const stories=[
  {
   "title": "С какой стороны карандаш?",
@@ -3349,6 +3424,13 @@ function storyRows(){
  }).join('');
  html('storyList',rows||'<div class="panel">Нет совпадений. Попробуйте сбросить фильтры.</div>')
 }
+function goStory(i){
+ hide();
+ setTimeout(()=>{
+ const reveal=()=>{$('sReset').click();const card=$('story'+i);card.open=true;card.style.scrollMarginTop='160px';card.scrollIntoView()};
+ if(storyMode())reveal();else{addEventListener('hashchange',reveal,{once:true});location.hash='stories'}
+ },235)
+}
 function activate(){
  const on=storyMode();
  $('stories').hidden=!on;document.querySelector('main').hidden=on;$('mode').hidden=on;
@@ -3356,7 +3438,10 @@ function activate(){
  document.querySelector('.brand span').textContent=on?'/ СТОРИС':'/ 40 REELS';
  document.title='Ирина Мельник · '+(on?'Сторис':'40 Reels');
  if(on){storyStats();storyRows()}
- scrollTo(0,0)
+ if(!on&&['#analytics','#new','#january'].includes(location.hash)){
+  if(location.hash==='#analytics'){$('metricsPanel').hidden=false;$('analytics').open=true;$('metricsPanel').scrollIntoView({block:'start'})}
+  else $('countrow').scrollIntoView()
+ }else scrollTo(0,0)
 }
 $('sections').onclick=e=>{if(e.target.dataset.hash)location.hash=e.target.dataset.hash};
 addEventListener('hashchange',activate);
