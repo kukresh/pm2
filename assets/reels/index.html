@@ -144,7 +144,7 @@ main{padding-bottom:40px}#metricsPanel{scroll-margin-top:180px}#groupHead,#nextT
 <details class="panel" id="analytics"><summary>Баланс контента и конверсия</summary><select id="scope" aria-label="Выборка"><option value="all">Вся база</option><option value="published">Только опубликованные</option><option value="subset">По фильтрам списка</option></select><div id="report"></div></details></div>
 <div class="row" id="countrow"><b id="count"></b><button class="link" id="reset">Сбросить</button></div>
 <div id="results"></div>
-<div class="filters"><button id="newset" class="link">Новые · 31–40</button><button id="jan" class="link">Январь · 23–30</button><a href="Irina.pdf">PDF · 40 сценариев</a></div><div class="muted" id="save">Версия 1.6 · Данные сохраняются в этом браузере</div>
+<div class="filters"><button id="newset" class="link">Новые · 31–40</button><button id="jan" class="link">Январь · 23–30</button><a href="Irina.pdf?v=1.6.1">PDF · 40 сценариев</a></div><div class="muted" id="save">Версия 1.6 · Данные сохраняются в этом браузере</div>
 </main>
 <section id="stories" hidden><h1>Сторис</h1><div id="sInfo" class="muted">32 серии · 128 кадров · Показатели вносятся вручную и сохраняются в этом браузере</div>
 <div class="panel" style="margin-top:18px"><div class="row"><h2>Что хочется сделать?</h2><a class="link" href="Stories.xlsx" download>Excel ↓</a></div><div id="legend"></div><details class="routine"><summary>Календарь публикаций</summary><div class="row"><button id="backM" aria-label="Предыдущий месяц">‹</button><b id="monthName"></b><button id="nextM" aria-label="Следующий месяц">›</button></div><p id="planInfo"></p><div id="days"></div></details>
@@ -1417,47 +1417,71 @@ const SCENARIOS = [
   "number": "28/40",
   "category": "Новогодняя серия",
   "planned": "2027-01-06",
-  "format": "Провокация",
-  "title": "Когда родственники узнали цену моих бровей",
-  "cover": "СКОЛЬКО ты за них отдала?!",
+  "format": "Скетч · Пересылки",
+  "title": "Подруга плохого не посоветует",
+  "cover": "СКОЛЬКО?! ЗА БРОВИ?!",
   "shots": [
    {
-    "time": "00:00—00:05",
-    "line": "Новогодние семейные застолья — прекрасная возможность узнать, сколько на самом деле должны стоить ваши брови.",
-    "action": "Ира за праздничным столом.",
-    "subtitle": "Сколько отдала?!"
+    "time": "00:00—00:03",
+    "line": "— СКОЛЬКО?! Ты за эти брови столько отдала?!",
+    "action": "Ира с распущенными волосами удивлённо отставляет кофе. Крупный план.",
+    "subtitle": "Сколько?!"
    },
    {
-    "time": "00:05—00:13",
-    "line": "Потому что у тёти Люды есть знакомая, которая делает в два раза дешевле. А у её соседки вообще пять лет ничего не выцвело.",
-    "action": "Ира перевоплощается в тётю Люду, надевает очки.",
-    "subtitle": "В два раза дешевле"
+    "time": "00:03—00:06",
+    "line": "Встречаются как-то две подружки. Одна только сделала перманент.",
+    "action": "Ира поворачивается к зрителю. Быстрая склейка.",
+    "subtitle": "Две подружки"
    },
    {
-    "time": "00:13—00:20",
-    "line": "И вот вы уже сидите и думаете, а не переплатили ли вы, собственно.",
-    "action": "Реакция удивлённой клиентки.",
-    "subtitle": "Я переплатила?"
+    "time": "00:06—00:10",
+    "line": "— Ты что, с ума сошла? У меня девочка в три раза дешевле делает!",
+    "action": "Первая подруга возмущённо жестикулирует.",
+    "subtitle": "В три раза дешевле"
    },
    {
-    "time": "00:20—00:32",
-    "line": "Я бы в таком случае предложила посмотреть на брови этой соседки. Через пять лет. При дневном свете. А потом уже решать, насколько выгодным оказалось это предложение.",
-    "action": "Макросъёмка качественных заживших работ.",
-    "subtitle": "При дневном свете"
+    "time": "00:10—00:13",
+    "line": "— Серьёзно? А хорошо делает?",
+    "action": "Вторая подруга с собранными волосами наклоняется к столу. Обратный ракурс.",
+    "subtitle": "А хорошо делает?"
    },
    {
-    "time": "00:32—00:40",
-    "line": "Хотя если вам нравятся собственные брови, зачем вам вообще соседка?",
-    "action": "Ира с невозмутимым выражением чистит мандарин.",
-    "subtitle": "А вам нравится?"
+    "time": "00:13—00:16",
+    "line": "— Конечно! Я у неё уже четыре года делаю!",
+    "action": "Первая подруга гордо поднимает подбородок.",
+    "subtitle": "Четыре года"
+   },
+   {
+    "time": "00:16—00:21",
+    "line": "— Подожди… А почему ты мне раньше её не советовала?",
+    "action": "Вторая подруга задумчиво смотрит на первую.",
+    "subtitle": "Почему раньше молчала?"
+   },
+   {
+    "time": "00:21—00:24",
+    "line": "— Ну…",
+    "action": "Первая отводит взгляд, отпивает кофе. Неловкая пауза.",
+    "subtitle": "Ну…"
+   },
+   {
+    "time": "00:24—00:25",
+    "line": "— Что?",
+    "action": "Вторая подруга вскидывает брови.",
+    "subtitle": "Что?"
+   },
+   {
+    "time": "00:25—00:29",
+    "line": "— Мы тогда ещё хорошо общались.",
+    "action": "Первая отвечает буднично, без улыбки. Секунда ошарашенного взгляда второй и резкий обрыв.",
+    "subtitle": "Мы тогда ещё хорошо общались."
    }
   ],
-  "caption": "У каждой из нас есть своя тётя Люда со знакомой, которая делает дешевле. Или только у меня? 😂",
+  "caption": "Подруга плохого не посоветует.\n\nХотя… смотря на каком этапе вашей дружбы. 😂\n\nОтправь той, с которой вы пока ещё хорошо общаетесь.",
   "kind": "Развлекательный",
   "service": "Брови",
   "age": "Для всех взрослых",
   "need": "Стоимость процедуры",
-  "goal": "Подписка",
+  "goal": "Охват",
   "priority": "Высокий"
  },
  {
@@ -3456,4 +3480,7 @@ function storyCSV(){
  const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));link.download='Irina-Stories.csv';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
 }
 activate();
+if(location.hash==='#reel-28'){
+ selected=27;tab=0;draw();$('sheet').showModal();requestAnimationFrame(()=>$('sheet').classList.add('visible'));
+}
 </script></html>
